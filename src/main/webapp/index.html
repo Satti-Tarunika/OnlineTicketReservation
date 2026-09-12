@@ -1,22 +1,42 @@
 <!DOCTYPE html>
+
 <html>
+
 <head>
+
     <title>Online Ticket Reservation</title>
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
     <h2>Online Ticket Reservation System</h2>
 
     <form action="SearchTicketServlet" method="post">
-        <input type="text" name="from" placeholder="From location" required><br><br>
 
-        <input type="text" name="to" placeholder="To location" required><br><br>
+        <label>From:</label>
+        <input type="text" name="from"
+               placeholder="From location" required>
 
-        <input type="date" name="date" required><br><br>
+        <br><br>
+
+        <label>To:</label>
+        <input type="text" name="to"
+               placeholder="To location" required>
+
+        <br><br>
+
+        <label>Date:</label>
+        <input type="date" name="date" required>
+
+        <br><br>
 
         <input type="submit" value="Search Tickets">
+
     </form>
 
 </body>
+
 </html>
